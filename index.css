@@ -1,0 +1,123 @@
+body {
+    font-family: "Happy Monkey", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    background: linear-gradient(lightskyblue,lightpink);
+    color: #ffffff;
+}
+
+#header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+h1, h2, h3, h4, p {
+    text-shadow: 0px 0px 2px black;
+}
+
+#propic {
+    width: 200px;
+    border: 8px solid #EFB0C9;
+    border-radius: 50%;
+}
+
+#bday-age {
+    border-radius: 5px;
+    background: #EFB0C9;
+    padding: 5px 10px;
+    margin: 15px 0 10px 0;
+}
+
+
+#bday-date {
+    border-radius: 5px;
+    background: #EFB0C9;
+    margin: 0;
+    padding: 5px 10px;
+}
+
+
+.gift-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 40px 0 0 0;
+}
+
+.gift-title {
+    margin:0 0 10px 0;
+}
+.gift-hint {
+    margin: 10px 0;
+}
+
+.giftcover{
+    width: 400px;
+    height: 400px;
+    margin:0px;
+    border: 6px solid aliceblue;
+    border-radius: 10px;
+    background-image: url("./images/giftcover.jpg");
+    background-size: cover;
+}
+
+
+
+#giftcover-happy:hover {
+    background-image: url("./images/happy.gif");
+    background-size: cover;
+}
+
+
+#giftcover-react:hover {
+    background-image: url("./images/react.gif");
+    background-size: cover;
+}
+#giftcover-genius:hover {
+    background-image: url("./images/genius.gif");
+    background-size: cover;
+
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    color: greenyellow;
+    
+    text-shadow: 0px 0px 3px black;
+    text-align:center;
+}
+#giftcover-badass:hover {
+    background-image: url("./images/badass.gif");
+    background-size: cover;
+}
+
+#giftcover-cheers {
+    height: 600px;
+}
+
+#giftcover-cheers:hover {
+    background-image: url("./images/cheers.gif");
+    background-size: cover;
+}
+
+
+/* utility class */
+.hideText {
+    font-size: 0px;
+}
+
+.footer {
+    margin: 40px 0px;
+    text-align: center;
+    color: green;
+    font-size: 20px;
+    font-style: italic;
+}
+
+.footer p a {
+    text-decoration: none;
+    background: blueviolet;
+    color: greenyellow;
+}
+    
+
